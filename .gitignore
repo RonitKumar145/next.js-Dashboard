@@ -1,0 +1,8 @@
+.env
+.env*.local
+.env.example
+*.env
+nextjs-dashboard/.env.example
+nextjs-dashboard/.env
+node_modules
+.next
